@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "mtc:block/mouse" },
+    "facing=south": { "model": "mtc:block/mouse", "y": 180 },
+    "facing=west":  { "model": "mtc:block/mouse", "y": 270 },
+    "facing=east":  { "model": "mtc:block/mouse", "y": 90 }
+  }
+}

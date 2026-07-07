@@ -1,0 +1,7 @@
+{
+  "block.mtc.monitor":  "Monitor",
+  "block.mtc.computer": "System Unit Block",
+  "block.mtc.keyboard": "Keyboard",
+  "block.mtc.mouse":    "Mouse",
+  "item.mtc.wire":      "Wire"
+}

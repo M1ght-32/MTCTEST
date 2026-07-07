@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,powered=false": { "model": "mtc:block/computer" },
+    "facing=north,powered=true":  { "model": "mtc:block/computer_on" },
+    "facing=south,powered=false": { "model": "mtc:block/computer",    "y": 180 },
+    "facing=south,powered=true":  { "model": "mtc:block/computer_on", "y": 180 },
+    "facing=west,powered=false":  { "model": "mtc:block/computer",    "y": 270 },
+    "facing=west,powered=true":   { "model": "mtc:block/computer_on", "y": 270 },
+    "facing=east,powered=false":  { "model": "mtc:block/computer",    "y": 90  },
+    "facing=east,powered=true":   { "model": "mtc:block/computer_on", "y": 90  }
+  }
+}

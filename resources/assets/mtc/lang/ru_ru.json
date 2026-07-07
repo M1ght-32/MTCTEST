@@ -1,0 +1,7 @@
+{
+  "block.mtc.monitor":  "Монитор",
+  "block.mtc.computer": "Системный блок",
+  "block.mtc.keyboard": "Клавиатура",
+  "block.mtc.mouse":    "Мышь",
+  "item.mtc.wire":      "Провод"
+}

@@ -1,0 +1,7 @@
+{
+  "comment": "Верхняя половина монитора — пустая. Геометрию рисует нижний блок (модель выше 1 блока).",
+  "textures": {
+    "particle": "mtc:block/monitor_particle"
+  },
+  "elements": []
+}
